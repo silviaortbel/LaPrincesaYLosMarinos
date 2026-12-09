@@ -2341,22 +2341,20 @@ function drawStart(t) {
 }
 
 function drawPlazaBackdrop(alpha) {
-  // siempre la misma plaza: cubre todo el fondo, alineada con el suelo del
-  // juego y con la arena prolongada hasta abajo
   const a = clamp(alpha, 0, 1);
-  ctx.fillStyle = '#3a2038';
+  ctx.fillStyle = '#3a2038'; // color de respaldo si la imagen no carga
   ctx.fillRect(0, 0, VW, VH);
+
   const img = IMG['fondo-plaza'];
   if (!img) return;
-  const s = Math.max(VW / img.width, GROUND / img.height);
-  const w = img.width * s, h = img.height * s;
+
+  // Escala la imagen para cubrir todo el lienzo
+  const s = Math.max(VW / img.width, VH / img.height);
+  const w = img.width * s;
+  const h = img.height * s;
+
   ctx.globalAlpha = a;
-  ctx.drawImage(img, (VW - w) / 2, GROUND - h, w, h);
-  const g = ctx.createLinearGradient(0, GROUND, 0, VH);
-  g.addColorStop(0, '#f4d9b4');
-  g.addColorStop(1, '#d8b084');
-  ctx.fillStyle = g;
-  ctx.fillRect(0, GROUND, VW, VH - GROUND);
+  ctx.drawImage(img, (VW - w) / 2, (VH - h) / 2, w, h);
   ctx.globalAlpha = 1;
 }
 function drawFinalScene(t) {
