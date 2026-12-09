@@ -15,16 +15,15 @@ La princesa y su ayudante marinero tienen una misión: llegar a la Plaza del Tor
 - **No hay límite de tiempo: el nivel termina al llegar a 100 puntos.** Cada **estrella vale 1 punto**, cada **caramelo 2** y cada **piruleta 3**.
 - Si caes o chocas, **vuelves al último banderín que hayas pasado**, no al principio. No hay vidas ni “game over”.
 - Hay **4 niveles** y **cada uno va un poco más rápido** que el anterior.
-- Al terminar los 4 se desbloquea el **Modo Fiesta** infinito, con récord.
 
 ### Niveles
 
 1. **El mundo de la princesa** — castillo de caramelo, arcoíris y nubes.
 2. **Las calles de Teruel** — fondo ilustrado con el viaducto, los edificios y los árboles. **Sin agujeros en el suelo**: solo hay que esquivar **jamones** (un salto) y **dinosaurios** (doble salto), y hay **plataformas de madera** para subirse a coger estrellas altas.
 3. **La charanga de los marinos** — fondo ilustrado con las torres mudéjares y el barco “Marinos”, con los niños de la charanga (tambor, trompeta y platillos) que se saltan con un salto y la pancarta de “Los Marinos” que necesita doble salto.
-4. **La Plaza del Torico** — fondo ilustrado de la plaza: el torico sobre su columna, fachadas de colores y cielo con nubes. Hay **toros** que esquivar y **baldas dobles** (una encima de otra) para subir a coger estrellas.
+4. **La Plaza del Torico** — fondo ilustrado de la plaza: el torico sobre su columna, fachadas de colores y cielo con nubes. Hay **vaquilleros** (un salto) y **toros** (doble salto) que esquivar, y **baldas dobles** (una encima de otra) para subir a coger estrellas.
 
-El progreso, los caramelos y el récord se guardan en el propio navegador.
+El progreso y los caramelos se guardan en el propio navegador.
 
 ## Jugar en el ordenador
 
@@ -62,7 +61,6 @@ También puedes abrir `index.html` de la raíz: redirige al juego.
 - **Ver el final directamente**: `.../juego/index.html?level=4&collect=1`.
 - **Ver el mapa con progreso de ejemplo**: `.../juego/index.html?demo=1&screen=map`.
 - **Ver la pantalla de victoria**: `.../juego/index.html?demo=1&screen=win`.
-- **Probar el modo fiesta**: `.../juego/index.html?screen=endless`.
 - **Borrar el progreso**: abre la consola del navegador y ejecuta `localStorage.removeItem('lpm-save-v1')`, luego recarga.
 
 ## Estructura
